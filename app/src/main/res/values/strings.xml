@@ -1,0 +1,131 @@
+<resources>
+    <string name="app_name">30_Days_Apps</string>
+
+    <!-- title bar -->
+    <string name="_30_days_of_being_text">30 Days Of Activities</string>
+
+    <!-- day of month -->
+    <string name="day_text">Day %1$s:</string>
+
+    <!-- motivational titles/descriptions/references    -->
+    <string name="badminton_title">Badminton</string>
+    <string name="badminton_desc">Kegiatan bermain badminton untuk menyegarkan tubuh sekaligus menyehatkan.</string>
+    <string name="badminton_ref">Photo by David Trinks on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="berenang_title">Berenang</string>
+    <string name="berenang_desc">Kegiatan berenang untuk menenangkan diri sekaligus melatih pernapasan.</string>
+    <string name="berenang_ref">Photo by Irish on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="ngopi_title">Ngopi</string>
+    <string name="ngopi_desc">Kegiatan ngopi sambil mengerjakan tugas kuliah untuk menambah fokus sekaligus membuat suasana belajar lebih nyaman.</string>
+    <string name="ngopi_ref">Photo by Rodrigo on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="novel_title">Novel</string>
+    <string name="novel_desc">Kegiatan membaca novel untuk menenangkan pikiran sekaligus menambah wawasan.</string>
+    <string name="novel_ref">Photo by Shivam Tiwari on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="voli_title">Voli</string>
+    <string name="voli_desc">Kegiatan bermain voli untuk menyegarkan tubuh sekaligus meningkatkan kekompakan dan kebugaran.</string>
+    <string name="voli_ref">Photo by Praise Judah on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="gaming_title">Gaming</string>
+    <string name="gaming_desc">Kegiatan yang sangat digemari anak muda.</string>
+    <string name="gaming_ref">Photo by Rille on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="bersepeda_title">Bersepeda</string>
+    <string name="bersepeda_desc">Kegiatan bersepeda untuk menyegarkan tubuh sekaligus meningkatkan kebugaran dan daya tahan.</string>
+    <string name="bersepeda_ref">Photo by Gariev on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="gym_title">Gym</string>
+    <string name="gym_desc">Kegiatan gym yang dapat membentuk badan menjadi lebih atletis.</string>
+    <string name="gym_ref">Photo by Shoham on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="mendaki_title">Mendaki</string>
+    <string name="mendaki_desc">Hobi ini juga banyak diminati dari kalangan remaja sampai orang tua .</string>
+    <string name="mendaki_ref">Photo by Eric Prouzet on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="joging_title">Joging</string>
+    <string name="joging_desc">Kegiatan joging untuk membakar kalori,biasa dilakukan di pagi dan sore hari.</string>
+    <string name="joging_ref">Photo by David Trinks on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="menggambar_title">Menggambar</string>
+    <string name="menggambar_desc">Kegiatan menggambar untuk menenangkan pikiran sekaligus mengasah kreativitas.</string>
+    <string name="menggambar_ref">Photo by Irish on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="biliard_title">Biliard</string>
+    <string name="biliard_desc">Kegiatan bermain biliard untuk melepas penat sekaligus melatih konsentrasi dan ketelitian.</string>
+    <string name="biliard_ref">Photo by Rodrigo on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="berkebun_title">Berkebun</string>
+    <string name="berkebun_desc">Kegiatan berkebun untuk menenangkan pikiran sekaligus merawat lingkungan.</string>
+    <string name="berkebun_ref">Photo by Shivam Tiwari on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="belanjabulanan_title">Belanja Bulanan</string>
+    <string name="belanjabulanan_desc">Kegiatan belanja bulanan untuk memenuhi kebutuhan rumah tangga sekaligus mengatur keuangan dengan lebih terencana.</string>
+    <string name="belanjabulanan_ref">Photo by Shoham on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="memasak_title">Memasak</string>
+    <string name="memasak_desc">Hobi yang suka dengan racikan rasa baru.</string>
+    <string name="memasak_ref">Photo by David Trinks on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="fotografi_title">Fotografi</string>
+    <string name="fotografi_desc">Mengasah mata untuk komposisi, dokumentasi, dan eksplorasi lingkungan.</string>
+    <string name="fotografi_ref">Photo by Shivam Tiwari on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="merajut_title">Merajut</string>
+    <string name="merajut_desc">Kegiatan merajut untuk menenangkan pikiran sekaligus melatih ketelitian dan kesabaran.</string>
+    <string name="merajut_ref">Photo by Shoham on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="belajarbahasa_title">Belajar Bahasa Baru</string>
+    <string name="belajarbahasa_desc">Kegiatan belajar bahasa baru untuk menambah pengetahuan sekaligus melatih kemampuan komunikasi.</string>
+    <string name="belajarbahasa_ref">Photo by David Trinks on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="catur_title">Catur</string>
+    <string name="catur_desc">Kegiatan bermain catur untuk melatih strategi sekaligus meningkatkan konsentrasi.</string>
+    <string name="catur_ref">Photo by Eric Prouzet on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="koleksibenda_title">Koleksi Benda</string>
+    <string name="koleksibenda_desc">Kegiatan mengoleksi benda untuk menyalurkan hobi sekaligus menambah wawasan tentang benda-benda tersebut.</string>
+    <string name="koleksibenda_ref">Photo by Shivam Tiwari on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="musik_title">Musik</string>
+    <string name="musik_desc">Kegiatan santai yang lebih menikmati musik dengan suasana yang cocok dengan genrennya.</string>
+    <string name="musik_ref">Photo by David Trinks on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="touring_title">Touring</string>
+    <string name="touring_desc">Kegiatan touring untuk menyegarkan pikiran sekaligus menjelajahi tempat baru.</string>
+    <string name="touring_ref">Photo by Shoham on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="nonton_title">Nonton</string>
+    <string name="nonton_desc">Kegiatan nonton yang biasannya sebagai terapi dari kegiatan yang melelahkan.</string>
+    <string name="nonton_ref">Photo by Shivam Tiwari on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="nyanyi_title">Nyanyi</string>
+    <string name="nyanyi_desc">Orang yang suka bernyanyi lebih identik dengan orang suka berbicara.</string>
+    <string name="nyanyi_ref">Photo by Shivam Tiwari on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="nribun_title">Nribun</string>
+    <string name="nribun_desc">Kegiatan menonton langsung di tribun stadion untuk merasakan keseruan pertandingan sekaligus melepas penat.</string>
+    <string name="nribun_ref">Photo by David Trinks on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="shopping_title">Shopping</string>
+    <string name="shopping_desc">Orang dengan hobi berbelanja dengan kebutuhannya atau sekedar suka berbelanja.</string>
+    <string name="shopping_ref">Photo by Shoham on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="tenismeja_title">Tenis Meja</string>
+    <string name="tenismeja_desc">Kegiatan bermain tenis meja untuk menyegarkan tubuh sekaligus melatih refleks dan konsentrasi.</string>
+    <string name="tenismeja_ref">Photo by Shivam Tiwari on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="basket_title">Basket</string>
+    <string name="basket_desc">Kegiatan bermain basket untuk menyegarkan tubuh sekaligus meningkatkan kerja sama tim dan kebugaran.</string>
+    <string name="basket_ref">Photo by David Trinks on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="arungjeram_title">Arung Jeram</string>
+    <string name="arungjeram_desc">Kegiatan arung jeram untuk menantang adrenalin sekaligus meningkatkan kerja sama tim dan keberanian.</string>
+    <string name="arungjeram_ref">Photo by Shoham on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+    <string name="skateboarding_title">Skateboarding</string>
+    <string name="skateboarding_desc">Kegiatan skateboarding untuk menantang keterampilan sekaligus meningkatkan keseimbangan dan keberanian.</string>
+    <string name="skateboarding_ref">Photo by Eric Prouzet on <a href='https://unsplash.com/'>Unsplash</a></string>
+
+</resources>
